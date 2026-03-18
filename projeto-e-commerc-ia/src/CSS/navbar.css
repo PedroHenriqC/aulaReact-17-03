@@ -1,9 +1,20 @@
 .navbar {
-  backdrop-filter: blur(10px);
-  background: rgba(0,0,0,0.5);
-  padding: 15px;
-  position: sticky;
+  position: fixed;
   top: 0;
+  width: 100%;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 30px;
+
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+
+  color: white;
+  z-index: 999;
 }
 
 .nav-container {
@@ -21,8 +32,8 @@
 }
 
 .search {
-  width: 40%;
-  padding: 10px;
+  width: 300px;
+  padding: 8px;
   border-radius: 10px;
   border: none;
 }
