@@ -50,24 +50,20 @@ export default function Cart({ cart, closeCart, addToCart, removeFromCart }) {
             <span>Subtotal</span>
             <span>R$ {subtotal.toFixed(2)}</span>
           </div>
-
           <div className="line">
             <span>Frete</span>
             <span>{frete === 0 ? "Grátis" : `R$ ${frete}`}</span>
           </div>
-
           <div className="total">
             <span>Total</span>
             <span>R$ {total.toFixed(2)}</span>
           </div>
-
           {/* 🔥 BOTÃO CORRIGIDO */}
-          <button
-            className="checkout-btn"
-            onClick={() => navigate("/checkout")}
-          >
-            Finalizar Compra
-          </button>
+          onClick=
+          {() => {
+            closeCart(); // 🔥 FECHA O CARRINHO
+            navigate("/checkout");
+          }}
         </div>
       </div>
     </div>

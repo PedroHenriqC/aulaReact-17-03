@@ -4,3 +4,10 @@
   gap: 20px;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
+
+.home-page {
+  background: url("https://www.gamevicio.com/wp-content/uploads/2025/09/Captura-de-tela-2025-09-12-131846.png") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+    padding-top: 90px; /* resolve navbar cobrindo */
+}
